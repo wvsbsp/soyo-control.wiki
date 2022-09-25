@@ -3,6 +3,7 @@
 ## Akkus
 ### Laderegler
 Victron BlueSolar MPPT
+### Ladegeräte
 ### BMS
 ### Gehäusebau
 Vorspannung/Pressen der Akkus mit Spanngurten oder Gewindestangen (Datenblatt der Akkus kgf-Wert beachten - 1kgf = 9,8N)
@@ -10,6 +11,8 @@ Zwischenlagen/Isolierung der Zellen mit Ikea-Schneidunterlagen "FINFÖRDELA", 28
 ### Verkabelung
 Dimensionierung des Querschnittes nach VDE 0298-4, Verlegeart A1 (Worst-Case), 2 stromführende Leiter
 ## Wechselrichter
+Victron MultiPlus-II 
+Hoymiles 1200
 SOYO 1200
 ## Management und Überwachung
 Shelly 3EM
